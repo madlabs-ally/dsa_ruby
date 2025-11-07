@@ -1,24 +1,16 @@
-# README
+# DSA in Ruby
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This repo is for learning Data Structures and Algorithms in Ruby.  
+The repo is organized by topics:
 
-Things you may want to cover:
+- `arrays/` - Problems related to arrays
+- `linked_lists/` - Problems related to linked lists
+- `stacks_queues/` - Stack and Queue problems
+- `trees_graphs/` - Trees and Graphs
+- `sorting_searching/` - Sorting and Searching algorithms
+- `dynamic_programming/` - DP problems
+- `greedy/` - Greedy algorithms
+- `backtracking/` - Backtracking problems
+- `misc/` - Other problems
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Each file contains a problem description, solution, and test cases.
